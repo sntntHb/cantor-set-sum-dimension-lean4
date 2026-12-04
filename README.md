@@ -1,5 +1,6 @@
 # FORM-21941: Hausdorff Dimension of Infinite Sums of Null-Sequence Middle $\alpha_i$ Cantor Sets (Lean 4)
 
+[![Verify Lean 4](https://github.com/sntntHb/cantor-set-sum-dimension-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/cantor-set-sum-dimension-lean4/actions/workflows/verify.yml)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234479-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4479)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and complete mathematical resolution of **Section 4.2, Question 4** from Justin Jacob, *Subsums of Null Sequences: A Survey and Open Questions* ([arXiv:2012.00813](https://arxiv.org/abs/2012.00813), `source/main.tex` line 225).
