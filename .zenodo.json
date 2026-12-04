@@ -1,0 +1,26 @@
+{
+  "title": "Hausdorff Dimension of Infinite Sums of Null-Sequence Middle-alpha_i Cantor Sets: Resolution of Jacob's Section 4.2 Question 4 (arXiv:2012.00813, FORM-21941) in Lean 4",
+  "upload_type": "software",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization and complete mathematical resolution of Section 4.2, Question 4 of J. Jacob, \"Subsums of Null Sequences: A Survey and Open Questions\" (arXiv:2012.00813), on the Hausdorff dimension of infinite sums of middle-alpha_i Cantor sets (Unsolved Science FORM-21941).",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Cantor sets",
+    "Hausdorff dimension",
+    "null sequences",
+    "achievement sets",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2012.00813",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}

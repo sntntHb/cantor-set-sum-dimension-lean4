@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Hausdorff Dimension of Infinite Sums of Null-Sequence Middle-alpha_i Cantor Sets in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/cantor-set-sum-dimension-lean4"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - Cantor sets
+  - Hausdorff dimension
+  - null sequences
+  - achievement sets
+  - Lean 4
+  - formal verification
+references:
+  - type: article
+    title: "Subsums of Null Sequences: A Survey and Open Questions"
+    authors:
+      - family-names: Jacob
+        given-names: Justin
+    year: 2020
+    identifiers:
+      - type: arxiv
+        value: "2012.00813"
